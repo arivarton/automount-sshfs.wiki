@@ -6,6 +6,8 @@ To use it just run the automounter.py with python 3.*
 ### URL
 `python3.4 automounter.py -u http://www.vg.no`
 ### Time to sleep after unsuccesfull connection
+Sleep 5 seconds:
+`python3.4 automounter.py -t 5`
 ### Time to sleep after succesfull connection
 ### How long to wait until time will be added
 ### Time to add
