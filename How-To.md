@@ -12,34 +12,9 @@ Sleep 5 seconds:
 ### Time to sleep after succesfull connection (in minutes)
 Sleep 3 minutes:  
 `python3.4 automounter.py -s 3`
-### How long to wait until time will be added
+### How long to wait until time will be added (in minutes)
+Sleep 2 minutes:  
+`python3.4 automounter.py -a 2`
 ### Time to add
-
-for i in range(len(sys.argv)):
-  # if url is set
-    if sys.argv[i] == "-u":
-        url = sys.argv[i + 1]
-    # if timeToSleep is set
-    elif sys.argv[i] == "-t":
-        timeToSleep = sys.argv[i + 1]
-    # Time to sleep after succesfull connection
-    elif sys.argv[i] == "-s":
-        timeToSleepSuccesfull = sys.argv[i + 1]
-    # Minutes to wait until sleep timer gets set higher
-    elif sys.argv[i] == "-a":
-        addTime = sys.argv[i + 1]
-    # *Minutes* to sleep after the addition has been set
-    elif sys.argv[i] == "-T":
-        timeToAdd = sys.argv[i + 1]
-    # Where the share should be mounted to
-    elif sys.argv[i] == "-m":
-        mountTo = sys.argv[i + 1]
-    # Where the share will be mounted from
-    elif sys.argv[i] == "-M":
-        mountFrom = sys.argv[i + 1]
-    # Where the share will be mounted from
-    elif sys.argv[i] == "-U":
-        userName = sys.argv[i + 1]
-    # Where the share will be mounted from
-    elif sys.argv[i] == "-f":
-        fileShare = sys.argv[i + 1]
+Sleep 5 minutes:  
+`python3.4 automounter.py -T 5`
