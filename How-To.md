@@ -3,12 +3,12 @@ This script was made to use with Python v3.
 To use it just run the automounter.py with python 3.*
 
 # Optional arguments are:
-## URL
+### URL
 `python3.4 automounter.py -u http://www.vg.no`
-## Time to sleep after unsuccesfull connection
-## Time to sleep after succesfull connection
-## How long to wait until time will be added
-## Time to add
+### Time to sleep after unsuccesfull connection
+### Time to sleep after succesfull connection
+### How long to wait until time will be added
+### Time to add
 
 for i in range(len(sys.argv)):
   # if url is set
