@@ -4,11 +4,14 @@ To use it just run the automounter.py with python 3.*
 
 # Optional arguments are:
 ### URL
+Set URL to http://www.vg.no:  
 `python3.4 automounter.py -u http://www.vg.no`
 ### Time to sleep after unsuccesfull connection
 Sleep 5 seconds:  
 `python3.4 automounter.py -t 5`
-### Time to sleep after succesfull connection
+### Time to sleep after succesfull connection (in minutes)
+Sleep 3 minutes:  
+`python3.4 automounter.py -s 3`
 ### How long to wait until time will be added
 ### Time to add
 
