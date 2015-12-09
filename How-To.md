@@ -21,4 +21,4 @@ Sleep 5 minutes:
 
 ### Run on startup
 Ive added this script in my ~/.profile like this:
-`python3.4 ~/Development/python/automount-sshfs/automounter.py -m /home/arivarton/Development/UMG/ -U arivarto -M /home/arivarto/public_html/ -f arivarton.com &
+`python3.4 ~/Development/python/automount-sshfs/automounter.py -m /home/arivarton/Development/UMG/ -U arivarto -M /home/arivarto/public_html/ -f arivarton.com &`
